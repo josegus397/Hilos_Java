@@ -1,0 +1,11 @@
+# Archivos compilados
+/build/
+/dist/
+*.class
+
+# Archivos NetBeans
+/nbproject/private/
+
+# Basura de sistema
+.DS_Store
+Thumbs.db
